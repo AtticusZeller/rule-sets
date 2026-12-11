@@ -2998,7 +2998,20 @@
                 "kaggle.com",
                 "kaggle.io",
                 "kaggle.net",
-                "kaggleusercontent.com"
+                "kaggleusercontent.com",
+                "drive.google.com",
+                "googledrive.com",
+                "drive.googleapis.com",
+                "drivefrontend-pa.googleapis.com",
+                "photos.google.com",
+                "googlephotos.com",
+                "photos.googleapis.com",
+                "photosdata-pa.googleapis.com",
+                "photosfirstparty-pa.googleapis.com",
+                "photoslibrary.googleapis.com",
+                "googleusercontent.com",
+                "usercontent.google.com",
+                "ggpht.com"
               ]
             }
           ]
