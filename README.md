@@ -22,7 +22,8 @@ traffic is explicitly excluded even when a parent vendor group contains it.
 An optional `<group>-exclude.json` is applied after the group's inputs are merged:
 the result matches the included domains AND NOT the excluded domains.
 `clean-exclude.json` excludes GitHub/Hugging Face, Google container/package
-registries, Go/TensorFlow downloads, Google Cloud Storage and Kaggle domains.
+registries, Go/TensorFlow downloads, Google Cloud Storage, Kaggle, and
+Google Drive/Photos domains (including their API and user-content/media CDNs).
 The exclusion file lives outside `source/clean/` so it cannot be merged as another
 positive rule. Run `bash main.sh clean` to rebuild the complete policy, including
 exclusions. Its outputs are `source/merged_clean.json` and `binary/clean.srs`.
