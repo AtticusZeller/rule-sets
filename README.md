@@ -14,19 +14,22 @@ The hand-maintained `source/clean/clean.json` adds `challenges.cloudflare.com`,
 The PayPal group also covers related services such as Braintree and Venmo.
 The Slack group does not add the [Slack Huddles media destinations](https://slack.com/help/articles/36284146785427-Guide-to-network-and-system-configuration-for-Slack-huddles);
 the ISP exit does not support UDP.
-Google and Apple are whole-provider groups, including YouTube and ordinary
-provider downloads. Microsoft/OneDrive, Netflix, Hugging Face and GitHub are not
-added as clean groups. The ISP allowance is 100 GB/month, so development/download
-traffic is explicitly excluded even when a parent vendor group contains it.
+Google and Apple are whole-provider groups, including ordinary provider
+downloads. Microsoft/OneDrive, Netflix, Hugging Face and GitHub are not
+added as clean groups. The ISP allowance is 100 GB/month, so high-bandwidth
+media, cloud storage, and development/download traffic is explicitly excluded
+even when a parent vendor group contains it.
 
-An optional `<group>-exclude.json` is applied after the group's inputs are merged:
-the result matches the included domains AND NOT the excluded domains.
-`clean-exclude.json` excludes GitHub/Hugging Face, Google container/package
-registries, Go/TensorFlow downloads, Google Cloud Storage, Kaggle, and
-Google Drive/Photos domains (including their API and user-content/media CDNs).
-The exclusion file lives outside `source/clean/` so it cannot be merged as another
-positive rule. Run `bash main.sh clean` to rebuild the complete policy, including
-exclusions. Its outputs are `source/merged_clean.json` and `binary/clean.srs`.
+Optional `<group>-exclude.json` and `<group>-exclude-list.txt` inputs are
+merged and applied after the group's inputs are merged: the result matches the
+included domains AND NOT the excluded domains. `clean-exclude.json` excludes
+GitHub/Hugging Face, Google container/package registries, Go/TensorFlow
+downloads, Google Cloud Storage, Kaggle, and Google Drive/Photos domains
+(including their API and user-content/media CDNs); `clean-exclude-list.txt`
+excludes upstream `geosite-youtube.srs`. The exclusion files live outside
+`source/clean/` so they cannot be merged as another positive rule. Run
+`bash main.sh clean` to rebuild the complete policy, including exclusions. Its
+outputs are `source/merged_clean.json` and `binary/clean.srs`.
 The name describes destinations selected for a checked exit; the rule-set does
 not test or guarantee exit-IP reputation or regional access.
 
