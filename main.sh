@@ -42,13 +42,29 @@ for group in "${groups[@]}"; do
 
     ./sing-box rule-set merge "$work_dir/merged_$group.json" -C "$work_dir/$group"
     # Optional exclusions apply to the entire aggregate, including nested vendor groups.
-    if [[ -f "$group-exclude.json" ]]; then
+    if [[ -f "$group-exclude.json" || -f "$group-exclude-list.txt" ]]; then
+        mkdir -p "$work_dir/$group-exclude"
+        if [[ -f "$group-exclude.json" ]]; then
+            cp "$group-exclude.json" "$work_dir/$group-exclude/"
+        fi
+        if [[ -f "$group-exclude-list.txt" ]]; then
+            while IFS= read -r url || [[ -n "$url" ]]; do
+                [[ -z "$url" || "$url" == \#* ]] && continue
+                filename=$(basename "$url")
+                wget -q "$url" -O "$work_dir/exclude-$filename"
+                json_name="$work_dir/$group-exclude/${filename%.srs}.json"
+                ./sing-box rule-set decompile "$work_dir/exclude-$filename" -o "$json_name"
+                ./sing-box rule-set upgrade "$json_name" -w
+                ./sing-box rule-set format "$json_name" -w
+            done <"$group-exclude-list.txt"
+        fi
+        ./sing-box rule-set merge "$work_dir/merged_${group}_exclude.json" -C "$work_dir/$group-exclude"
         jq -s '.[0] as $include | .[1] as $exclude | $include | .rules = [{
             type: "logical", mode: "and", rules: [
                 {type: "logical", mode: "or", rules: $include.rules},
                 {type: "logical", mode: "or", invert: true, rules: $exclude.rules}
             ]
-        }]' "$work_dir/merged_$group.json" "$group-exclude.json" > "$work_dir/filtered_$group.json"
+        }]' "$work_dir/merged_$group.json" "$work_dir/merged_${group}_exclude.json" > "$work_dir/filtered_$group.json"
         mv "$work_dir/filtered_$group.json" "$work_dir/merged_$group.json"
     fi
     ./sing-box rule-set compile "$work_dir/merged_$group.json" -o "$work_dir/$group.srs"
