@@ -10,7 +10,8 @@ list plus optional hand-maintained `source/<group>/<group>.json` additions.
 
 `clean-list.txt` combines Anthropic, OpenAI, Google, Apple, PayPal and Slack.
 The hand-maintained `source/clean/clean.json` adds `challenges.cloudflare.com`,
-`dash.cloudflare.com`, and Arena (`arena.ai`, plus legacy `lmarena.ai`).
+`dash.cloudflare.com`, Linear (`linear.app`), and Arena (`arena.ai`, plus legacy
+`lmarena.ai`).
 The PayPal group also covers related services such as Braintree and Venmo.
 The Slack group does not add the [Slack Huddles media destinations](https://slack.com/help/articles/36284146785427-Guide-to-network-and-system-configuration-for-Slack-huddles);
 the ISP exit does not support UDP.
