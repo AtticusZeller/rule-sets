@@ -468,8 +468,6 @@
         "qiao-cn.com",
         "qpx.googleflights.net",
         "radio.itunes.apple.com",
-        "recaptcha-cn.net",
-        "recaptcha.net",
         "redirector.bdn.dev",
         "redirector.c.chat.google.com",
         "redirector.c.mail.google.com",
@@ -2521,6 +2519,7 @@
         "chainedbox.com",
         "chainnode.com",
         "chaip.me",
+        "challenges.cloudflare-cn.com",
         "changanfunds.com",
         "changba.com",
         "changdunovel.com",
@@ -4103,6 +4102,7 @@
         "geektool.top",
         "geely.com",
         "geetest.com",
+        "geevisit.com",
         "geforce.cn",
         "gefund.com.cn",
         "gei6.com",
@@ -4251,6 +4251,7 @@
         "gsadds.com",
         "gsctyiptv.cn",
         "gseen.com",
+        "gsensebot.com",
         "gsgh.cn",
         "gsjtyiptv.cn",
         "gslbdns.com",
@@ -7174,6 +7175,8 @@
         "realme.net",
         "realmebbs.com",
         "realmemobile.com",
+        "recaptcha-cn.net",
+        "recaptcha.net",
         "redcross.org.cn",
         "redelight.cn",
         "redenmc.com",
@@ -9735,14 +9738,14 @@
         "zzzmap.com"
       ],
       "domain_regex": [
-        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-        ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
-        ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+        "^.+-mihayo\\.akamaized\\.net$",
         "^nis.+\\.10010\\.com$",
-        "^.+-mihayo\\.akamaized\\.net$"
+        ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+        ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
       ]
     },
     {
