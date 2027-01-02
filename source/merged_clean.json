@@ -2690,6 +2690,13 @@
               ]
             },
             {
+              "domain_suffix": [
+                "botstop.com",
+                "hcaptcha.com",
+                "hcaptchastatus.com"
+              ]
+            },
+            {
               "domain": [
                 "browser-intake-datadoghq.com",
                 "o207216.ingest.sentry.io",
@@ -2988,6 +2995,50 @@
                 "slackdemo.com",
                 "slackhq.com"
               ]
+            },
+            {
+              "domain_suffix": [
+                "link.com",
+                "stripe-terminal-local-reader.net",
+                "stripe.com",
+                "stripe.dev",
+                "stripe.events",
+                "stripe.global",
+                "stripe.network",
+                "stripecdn.com"
+              ]
+            },
+            {
+              "domain": [
+                "ads-api.twitter.com",
+                "o30969.ingest.us.sentry.io"
+              ],
+              "domain_suffix": [
+                "ads-twitter.com",
+                "cms-twdigitalassets.com",
+                "periscope.tv",
+                "pscp.tv",
+                "t.co",
+                "tellapart.com",
+                "tweetdeck.com",
+                "twimg.com",
+                "twitpic.com",
+                "twitter.biz",
+                "twitter.com",
+                "twitter.jp",
+                "twitter.map.fastly.net",
+                "twittercommunity.com",
+                "twitterflightschool.com",
+                "twitterinc.com",
+                "twitteroauth.com",
+                "twitterstat.us",
+                "twtrdns.net",
+                "twttr.com",
+                "twttr.net",
+                "twvid.com",
+                "vine.co",
+                "x.com"
+              ]
             }
           ]
         },
@@ -3037,7 +3088,12 @@
                 "photoslibrary.googleapis.com",
                 "googleusercontent.com",
                 "usercontent.google.com",
-                "ggpht.com"
+                "ggpht.com",
+                "video.twimg.com",
+                "twvid.com",
+                "periscope.tv",
+                "pscp.tv",
+                "stripe-terminal-local-reader.net"
               ]
             },
             {
