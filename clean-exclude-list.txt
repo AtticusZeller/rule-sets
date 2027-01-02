@@ -1,1 +1,2 @@
 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs
+https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-xai.srs

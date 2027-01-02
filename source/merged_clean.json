@@ -3097,6 +3097,15 @@
               ]
             },
             {
+              "domain_suffix": [
+                "grok.com",
+                "grok.x.com",
+                "grokbot.com",
+                "grokipedia.com",
+                "x.ai"
+              ]
+            },
+            {
               "domain": [
                 "jnn-pa.googleapis.com",
                 "wide-youtube.l.google.com",
