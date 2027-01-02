@@ -14,7 +14,6 @@
                 "arena.ai",
                 "challenges.cloudflare.com",
                 "dash.cloudflare.com",
-                "hcaptcha.com",
                 "linear.app",
                 "lmarena.ai"
               ]
@@ -2688,6 +2687,13 @@
               "domain_regex": [
                 "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
                 "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+              ]
+            },
+            {
+              "domain_suffix": [
+                "botstop.com",
+                "hcaptcha.com",
+                "hcaptchastatus.com"
               ]
             },
             {
