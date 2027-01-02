@@ -2997,18 +2997,6 @@
               ]
             },
             {
-              "domain_suffix": [
-                "link.com",
-                "stripe-terminal-local-reader.net",
-                "stripe.com",
-                "stripe.dev",
-                "stripe.events",
-                "stripe.global",
-                "stripe.network",
-                "stripecdn.com"
-              ]
-            },
-            {
               "domain": [
                 "ads-api.twitter.com",
                 "o30969.ingest.us.sentry.io"
@@ -3092,8 +3080,7 @@
                 "video.twimg.com",
                 "twvid.com",
                 "periscope.tv",
-                "pscp.tv",
-                "stripe-terminal-local-reader.net"
+                "pscp.tv"
               ]
             },
             {

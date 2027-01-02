@@ -5,5 +5,4 @@ https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.s
 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs
 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-slack.srs
 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-twitter.srs
-https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-stripe.srs
 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-hcaptcha.srs
